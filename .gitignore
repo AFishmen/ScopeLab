@@ -1,0 +1,44 @@
+# Python 虚拟环境
+.venv/
+.venv-*/
+.venv_*/
+venv/
+env/
+.python-version
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# VS Code 配置
+.vscode/
+.idea/
+
+# 打包生成文件
+build/
+dist/
+*.egg-info/
+
+# 日志文件
+*.log
+*.log.*
+
+# 本地环境变量
+.env
+.env.*
+
+# 示波器测量数据
+data/
+measurements/
+measurements.sqlite3*
+measurement.json
+waveforms.npz
+CH[1-4].csv
+scope.png
+plot.png
+
+# 系统临时文件
+*.swp
+.DS_Store
+Thumbs.db
